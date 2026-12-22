@@ -1,516 +1,464 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-color-mode="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Wallelgn Melese Tema — Climate Change, AI &amp; Environmental Risk Researcher</title>
+  <title>Wallelgn Melese Tema — Climate AI, Environmental Risk &amp; Research</title>
   <meta name="description" content="Academic &amp; research portfolio of Wallelgn Melese Tema — African Union Scholar, MSc Climate Change Engineering (PAUWES), Environmental Engineer, and Climate-AI Specialist." />
-  <meta property="og:title" content="Wallelgn Melese Tema — Climate, AI &amp; Risk Researcher" />
-  <meta property="og:description" content="Climate &amp; environmental modelling, physics-guided machine learning, early warning systems, and disaster risk research." />
-  <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Sriracha&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Subtle Top Atmospheric Accent -->
-  <div class="top-accent" aria-hidden="true"></div>
+  <!-- Sticky Translucent Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="wrapper header-inner">
+      <div class="header-left">
+        <a href="#top" class="wordmark" aria-label="Wallelgn Melese Tema">
+          Wallelgn Tema
+        </a>
+        <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+          <a href="#articles">Publications</a>
+          <a href="#thesis">Thesis</a>
+          <a href="#projects">Projects</a>
+          <a href="#career">Career</a>
+          <a href="#awards">Awards</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
 
-  <!-- Navigation -->
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="Wallelgn Melese Tema Home">
-        <span class="brand-mark">WMT</span>
-        <span class="brand-text">Wallelgn Melese Tema</span>
-      </a>
-
-      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
-        <a href="#research">Research</a>
-        <a href="#publications">Publications</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#education">Education</a>
-        <a href="#awards">Awards</a>
-        <a href="#contact">Contact</a>
-      </nav>
-
-      <div class="header-actions">
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle color theme">
-          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      <div class="header-tools">
+        <button class="icon-btn" id="searchToggle" aria-label="Search publications and projects" title="Search (/)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
         </button>
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
-          <span></span><span></span>
+        <button class="icon-btn" id="soundToggle" aria-label="Toggle UI sound effects" title="Toggle subtle UI sounds" aria-pressed="true">
+          <svg class="sound-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+          <svg class="sound-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
         </button>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark and light mode" title="Activate dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a class="icon-btn" href="assets/docs/Wallelgn_Melese_Tema_CV.pdf" target="_blank" rel="noopener" aria-label="Download CV PDF" title="Download CV (PDF)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        </a>
+        <button class="icon-btn mobile-only" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Collapsible Quick Search Bar -->
+    <div class="search-drawer" id="searchDrawer" hidden>
+      <div class="wrapper search-inner">
+        <input type="search" id="searchInput" placeholder="Filter publications &amp; projects by keyword (e.g. wildfire, CMIP6, TreeSHAP, methane)..." aria-label="Search publications and projects" />
+        <button type="button" class="search-clear" id="searchClear">Clear</button>
       </div>
     </div>
   </header>
 
-  <main>
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <div class="eyebrow-row">
-            <span class="badge badge-accent">African Union Scholar · PAUWES</span>
-            <span class="badge badge-outline">2026 UNFCCC AI Award Semi-Finalist</span>
-          </div>
+  <!-- Sky-Gradient Hero with Layered SVG Clouds & Dark-Mode Stars -->
+  <section class="sky-hero" id="top">
+    <!-- Twinkling Stars (visible in dark mode) -->
+    <svg class="hero-stars" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <circle cx="140" cy="60" r="1.5" fill="#fff" opacity="0.8"/>
+      <circle cx="320" cy="40" r="1.2" fill="#fff" opacity="0.6"/>
+      <circle cx="480" cy="95" r="1.8" fill="#ffe89e" opacity="0.75"/>
+      <circle cx="670" cy="50" r="1.3" fill="#fff" opacity="0.65"/>
+      <circle cx="890" cy="35" r="1.6" fill="#fff" opacity="0.8"/>
+      <circle cx="1060" cy="82" r="1.2" fill="#fff" opacity="0.55"/>
+      <circle cx="1220" cy="48" r="1.7" fill="#ffe89e" opacity="0.8"/>
+      <circle cx="1360" cy="110" r="1.3" fill="#fff" opacity="0.6"/>
+      <circle cx="230" cy="140" r="1.1" fill="#fff" opacity="0.5"/>
+      <circle cx="790" cy="120" r="1.4" fill="#fff" opacity="0.6"/>
+      <circle cx="1140" cy="150" r="1.2" fill="#fff" opacity="0.5"/>
+    </svg>
 
-          <h1 class="hero-title">
-            Advancing <em>climate resilience</em> through physics-guided AI &amp; environmental risk modelling.
-          </h1>
+    <div class="wrapper hero-content">
+      <div class="hero-bio">
+        <p class="hero-greeting">
+          Hi, I'm <span class="spicy">Wallelgn Melese Tema</span>
+        </p>
+        <h1 class="hero-headline">
+          Climate Change Engineer &amp; Environmental AI Researcher
+        </h1>
+        <p class="hero-summary">
+          African Union Scholar &amp; MSc candidate in Climate Change Engineering at <strong>PAUWES</strong> (Tlemcen, Algeria). I build physics-guided deep learning models, explainable climate-risk surrogates, and multi-hazard early warning systems across African landscapes.
+        </p>
+        <div class="hero-actions">
+          <a href="assets/docs/Wallelgn_Melese_Tema_CV.pdf" target="_blank" rel="noopener" class="cta-primary">
+            Download CV (PDF)
+          </a>
+          <a href="assets/docs/Wallelgn_Melese_Tema_Europass_CV.pdf" target="_blank" rel="noopener" class="cta-secondary">
+            Europass CV
+          </a>
+          <a href="https://orcid.org/0009-0006-2127-7609" target="_blank" rel="noopener" class="cta-link">
+            ORCID ↗
+          </a>
+          <a href="https://www.linkedin.com/in/wallelgnmelese/" target="_blank" rel="noopener" class="cta-link">
+            LinkedIn ↗
+          </a>
+          <a href="https://github.com/bezaleel90" target="_blank" rel="noopener" class="cta-link">
+            GitHub ↗
+          </a>
+        </div>
+      </div>
 
-          <p class="hero-lead">
-            I am <strong>Wallelgn Melese Tema</strong>, an Environmental Engineer and MSc candidate in Climate Change Engineering at the Pan African University Institute of Water and Energy Sciences (PAUWES, Tlemcen, Algeria). My work bridges Earth observation, CMIP6 climate projections, explainable machine learning, and multi-hazard early warning systems across African landscapes.
-          </p>
+      <div class="hero-portrait-cluster">
+        <div class="portrait-frame">
+          <img src="assets/img/profile.jpg" alt="Wallelgn Melese Tema" />
+        </div>
+        <div class="hero-badges">
+          <span class="mini-chip">3 Published · 7 Under Review</span>
+          <span class="mini-chip">UNFCCC AI Award Semi-Finalist</span>
+          <span class="mini-chip">IADM Cluster Co-Lead</span>
+        </div>
+      </div>
+    </div>
 
-          <div class="hero-cta">
-            <a href="#publications" class="btn btn-primary">Explore Publications</a>
-            <a href="assets/docs/Wallelgn_Melese_Tema_CV.pdf" class="btn btn-secondary" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-              Download CV (PDF)
-            </a>
-            <a href="assets/docs/Wallelgn_Melese_Tema_Europass_CV.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Europass CV</a>
-          </div>
+    <!-- Layered Josh-Comeau-Style Cloud & Wave Transition -->
+    <div class="cloud-scape" aria-hidden="true">
+      <svg class="cloud-layer cloud-back" viewBox="0 0 1440 170" preserveAspectRatio="none">
+        <path d="M0,115 C160,65 280,125 460,85 C640,45 780,110 980,75 C1160,42 1300,88 1440,60 L1440,170 L0,170 Z"/>
+      </svg>
+      <svg class="cloud-layer cloud-mid" viewBox="0 0 1440 150" preserveAspectRatio="none">
+        <path d="M0,95 C190,130 330,55 540,95 C730,130 900,55 1120,90 C1270,115 1370,78 1440,88 L1440,150 L0,150 Z"/>
+      </svg>
+      <svg class="cloud-layer cloud-front" viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,78 C240,18 460,110 740,68 C1000,30 1220,96 1440,56 L1440,120 L0,120 Z"/>
+      </svg>
+    </div>
+  </section>
 
-          <div class="social-strip">
-            <a href="https://orcid.org/0009-0006-2127-7609" target="_blank" rel="noopener" class="social-pill">
-              <span class="dot dot-orcid"></span> ORCID 0009-0006-2127-7609
-            </a>
-            <a href="https://www.linkedin.com/in/wallelgnmelese/" target="_blank" rel="noopener" class="social-pill">
-              LinkedIn
-            </a>
-            <a href="https://github.com/bezaleel90" target="_blank" rel="noopener" class="social-pill">
-              GitHub
-            </a>
-            <a href="https://hanielcj1234-disaster-classifier-ai.hf.space" target="_blank" rel="noopener" class="social-pill">
-              Live AI Demo ↗
-            </a>
-            <a href="mailto:hanielcj1234@gmail.com" class="social-pill">
-              hanielcj1234@gmail.com
-            </a>
+  <!-- Main Content -->
+  <main class="main-canvas">
+    <!-- Iconic 2-Column Layout: Left Editorial Feed (2fr) + Right Categories & Popular Content (1fr) -->
+    <section class="wrapper editorial-grid" id="articles">
+      <div class="feed-col">
+        <div class="feed-heading-row">
+          <h2 class="kicker">PUBLICATIONS &amp; RESEARCH OUTPUT</h2>
+          <span class="active-filter-label" id="activeFilterLabel">Showing all 10 papers</span>
+        </div>
+
+        <div class="article-feed" id="articleFeed"></div>
+
+        <button type="button" class="show-more-btn" id="showMoreBtn" hidden>
+          Show all publications <span class="arrow">→</span>
+        </button>
+      </div>
+
+      <aside class="sidebar-col">
+        <div class="sidebar-block">
+          <h2 class="kicker">BROWSE BY CATEGORY</h2>
+          <div class="category-pills" id="categoryPills" role="tablist" aria-label="Filter publications by category">
+            <button class="cat-pill active" data-cat="all">All (10)</button>
+            <button class="cat-pill" data-cat="published">Published (3)</button>
+            <button class="cat-pill" data-cat="preprint">Preprints &amp; Review (7)</button>
+            <button class="cat-pill" data-cat="first-author">First Author</button>
+            <button class="cat-pill" data-cat="climate-ai">Climate AI</button>
+            <button class="cat-pill" data-cat="cmip6">CMIP6</button>
+            <button class="cat-pill" data-cat="wildfire">Wildfire Risk</button>
+            <button class="cat-pill" data-cat="agriculture">Agriculture &amp; Crop</button>
+            <button class="cat-pill" data-cat="spatial-ml">Spatial ML &amp; GIS</button>
           </div>
         </div>
 
-        <aside class="hero-card">
-          <div class="portrait-wrap">
-            <img src="assets/img/profile.jpg" alt="Portrait of Wallelgn Melese Tema" class="portrait-img" />
-            <div class="portrait-caption">
-              <span class="mono">Tlemcen, Algeria · Ethiopian</span>
-            </div>
-          </div>
-          <div class="quick-facts">
-            <div class="fact-item">
-              <span class="fact-label">Current Role</span>
-              <span class="fact-value">Cluster Co-Lead, AI &amp; Risk Intelligence · IADM</span>
-            </div>
-            <div class="fact-item">
-              <span class="fact-label">MSc Thesis</span>
-              <span class="fact-value">Physics-Guided ConvLSTM Heatwave Prediction (Omo-Gibe Basin)</span>
-            </div>
-            <div class="fact-item">
-              <span class="fact-label">Supervisors</span>
-              <span class="fact-value">Dr. E. Afrifa-Yamoah (ECU) &amp; Prof. G. Lohmann (AWI)</span>
-            </div>
-          </div>
-        </aside>
-      </div>
+        <div class="sidebar-block sticky-popular">
+          <h2 class="kicker">POPULAR CONTENT</h2>
+          <ul class="popular-list">
+            <li>
+              <a href="https://doi.org/10.1038/s41598-026-73176-5" target="_blank" rel="noopener">
+                <span class="pop-arrow" aria-hidden="true">→</span>
+                <span>Wildfire Risk Screening in Ghana's Guinea Savannah (<em>Scientific Reports</em>)</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://doi.org/10.31223/X5NJ97" target="_blank" rel="noopener">
+                <span class="pop-arrow" aria-hidden="true">→</span>
+                <span>TreeSHAP Attribution of Process-Based Crop Climate Risk (<em>EarthArXiv</em>)</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://hanielcj1234-disaster-classifier-ai.hf.space" target="_blank" rel="noopener">
+                <span class="pop-arrow" aria-hidden="true">→</span>
+                <span>Interactive Natural Disaster AI Classifier (Hugging Face Demo)</span>
+              </a>
+            </li>
+            <li>
+              <a href="#thesis">
+                <span class="pop-arrow" aria-hidden="true">→</span>
+                <span>Physics-Guided ConvLSTM Heatwave Prediction (MSc Thesis)</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://doi.org/10.65555/qkftyb78" target="_blank" rel="noopener">
+                <span class="pop-arrow" aria-hidden="true">→</span>
+                <span>Carbon Footprint Assessment in Higher Education (AASTU Case Study)</span>
+              </a>
+            </li>
+            <li>
+              <a href="assets/docs/Wallelgn_Melese_Tema_CV.pdf" target="_blank" rel="noopener">
+                <span class="pop-arrow" aria-hidden="true">→</span>
+                <span>Download Full Academic CV (2 Pages, PDF)</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </aside>
+    </section>
 
-      <!-- Impact Metrics Bar -->
-      <div class="container">
-        <div class="metrics-bar">
-          <div class="metric">
-            <span class="metric-num">3</span>
-            <span class="metric-label">Peer-Reviewed Publications<br><small>incl. Scientific Reports &amp; Cambridge UP</small></span>
-          </div>
-          <div class="metric">
-            <span class="metric-num">7</span>
-            <span class="metric-label">Preprints &amp; Under Review<br><small>incl. EarthArXiv DOI 10.31223/X5NJ97</small></span>
-          </div>
-          <div class="metric">
-            <span class="metric-num">60 ECTS</span>
-            <span class="metric-label">PAUWES MSc Standing<br><small>Grade A / Excellent (86.76 / 100)</small></span>
-          </div>
-          <div class="metric">
-            <span class="metric-num">2026</span>
-            <span class="metric-label">UNFCCC AI Award<br><small>Semi-Finalist · Ghana &amp; Burkina Faso Pilot</small></span>
-          </div>
+    <!-- MSc Thesis Callout (Josh Comeau Info-Box Style) -->
+    <section class="wrapper section-block" id="thesis">
+      <h2 class="kicker">ONGOING MSC THESIS · PAUWES</h2>
+      <div class="callout-box">
+        <div class="callout-badge">PAUWES · 60 ECTS (Grade A / Excellent · 86.76/100)</div>
+        <h3>Physics-Guided Spatiotemporal Learning for Physically Consistent Heatwave Prediction Across Climate and Elevation Gradients</h3>
+        <p>
+          Supervised by <strong>Dr. Ebenezer Afrifa-Yamoah</strong> (Edith Cowan University) and <strong>Prof. Gerrit Lohmann</strong> (Alfred Wegener Institute). This thesis tests whether conditional process-informed regularization—penalizing physically implausible positive temperature sensitivities to soil moisture and vegetation—improves next-day maximum-temperature forecasting and heatwave classification over an architecture-matched unconstrained ConvLSTM across Ethiopia's Omo-Gibe Basin (400 m – 3,000+ m) using MODIS, ERA5-Land, CHIRPS, SRTM, SMAP, and Ethiopian Meteorological Agency station records (2003–2025).
+        </p>
+        <div class="inline-tags">
+          <span>ConvLSTM</span><span>Physics-Guided ML</span><span>MODIS</span><span>ERA5-Land</span><span>CHIRPS</span><span>SRTM</span><span>SMAP</span><span>Conformal Calibration</span>
         </div>
       </div>
     </section>
 
-    <!-- Research Focus & MSc Thesis -->
-    <section class="section" id="research">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">01 · Research Agenda</span>
-          <h2>Research Focus &amp; Ongoing MSc Thesis</h2>
-          <p>Developing uncertainty-aware, physically consistent environmental risk models across sparse-observation African landscapes.</p>
-        </div>
-
-        <div class="pillars-grid">
-          <article class="pillar-card">
-            <span class="pillar-num">01</span>
-            <h3>Climate &amp; Weather Extremes</h3>
-            <p>High-resolution heatwave, wildfire, extreme rainfall, and drought modelling integrating ERA5-Land, CHIRPS, FLDAS multi-depth soil moisture, MODIS/VIIRS, and bias-corrected CMIP6 ensembles.</p>
-          </article>
-          <article class="pillar-card">
-            <span class="pillar-num">02</span>
-            <h3>Physics-Guided &amp; Explainable AI</h3>
-            <p>Conditional process-informed regularization (ConvLSTM), gradient-boosted surrogates (LightGBM, XGBoost, CatBoost), TreeSHAP attribution, base-rate calibration, and spatial-block cross-validation.</p>
-          </article>
-          <article class="pillar-card">
-            <span class="pillar-num">03</span>
-            <h3>Early Warning &amp; Agro-Ecosystem Risk</h3>
-            <p>Translating process-based crop simulations (APSIM NextGen) and multi-source Earth observation into calibrated failure-risk probabilities, screening tools, and zone-specific climate adaptation guidance.</p>
-          </article>
-        </div>
-
-        <div class="thesis-spotlight">
-          <div class="thesis-meta">
-            <span class="badge badge-accent">MSc Thesis · PAUWES (2025 – 2027)</span>
-            <span class="mono">Omo-Gibe Basin, Ethiopia (400 m – 3,000+ m)</span>
+    <!-- Selected Projects -->
+    <section class="wrapper section-block" id="projects">
+      <h2 class="kicker">SELECTED PROJECTS &amp; SYSTEMS</h2>
+      <div class="projects-grid">
+        <article class="flat-card">
+          <div class="card-meta">
+            <span class="mono">Mar 2026 – Present</span>
+            <span class="status-pill">Active</span>
           </div>
-          <h3>Physics-Guided Spatiotemporal Learning for Physically Consistent Heatwave Prediction Across Climate and Elevation Gradients</h3>
-          <p>
-            Investigates whether conditional process-informed regularization—penalizing physically implausible positive temperature sensitivities to soil moisture and vegetation—improves next-day maximum air temperature prediction and heatwave classification over an architecture-matched unconstrained ConvLSTM on independent Ethiopian Meteorological Agency (EMA) station records (2003–2025).
-          </p>
-          <div class="thesis-tags">
-            <span>ConvLSTM</span><span>MODIS</span><span>ERA5-Land</span><span>CHIRPS</span><span>SRTM</span><span>SMAP</span><span>Spatial Holdouts</span><span>Conformal &amp; Isotonic Calibration</span>
+          <h3>Global Methane Monitoring Pipeline</h3>
+          <p>Automated data pipeline for satellite-based global methane emission trend analysis, anomaly tracking, and geospatial visualisation.</p>
+          <div class="inline-tags"><span>Python</span><span>NetCDF</span><span>Remote Sensing</span></div>
+        </article>
+
+        <article class="flat-card">
+          <div class="card-meta">
+            <span class="mono">Oct 2025 – Present</span>
+            <a href="https://hanielcj1234-disaster-classifier-ai.hf.space" target="_blank" rel="noopener" class="inline-link">Launch Demo →</a>
           </div>
-        </div>
+          <h3>Natural Disaster Prediction Model with Curated Sensor Data</h3>
+          <p>Deep learning multi-hazard classifier trained on curated environmental sensor data with a public web demonstration hosted on Hugging Face Spaces.</p>
+          <div class="inline-tags"><span>Deep Learning</span><span>PyTorch</span><span>Hugging Face</span></div>
+        </article>
+
+        <article class="flat-card">
+          <div class="card-meta">
+            <span class="mono">Jan – Mar 2026</span>
+            <span class="status-pill pink">UNFCCC AI Semi-Finalist</span>
+          </div>
+          <h3>Early Warning System for Climate-Induced Natural Disasters</h3>
+          <p>Open-source AI multi-hazard early warning and climate resilience platform combining CMIP6 climate projections with human–environment interaction data, piloted in Ghana and Burkina Faso.</p>
+          <div class="inline-tags"><span>CMIP6</span><span>Multi-Hazard EWS</span><span>Explainable AI</span></div>
+        </article>
+
+        <article class="flat-card">
+          <div class="card-meta">
+            <span class="mono">2023 – 2024</span>
+            <span class="status-pill">ESIA &amp; Field</span>
+          </div>
+          <h3>Environmental &amp; Biodiversity Impact Assessments</h3>
+          <p>Quantitative environmental assessment and ISO 14001 management across Tulu Kapi Gold Mine EIA (2023), Aisha Wind Farm Biodiversity Study (2024), and Calub Hilala LNG EIA (2024).</p>
+          <div class="inline-tags"><span>EIA / ESIA</span><span>Biodiversity</span><span>ISO 14001</span><span>GIS</span></div>
+        </article>
       </div>
     </section>
 
-    <!-- Publications Section -->
-    <section class="section section-alt" id="publications">
-      <div class="container">
-        <div class="section-header pub-header">
-          <div>
-            <span class="section-kicker">02 · Scholarly Output</span>
-            <h2>Publications &amp; Preprints</h2>
-            <p>3 peer-reviewed publications (2 first-author) and 7 preprints / manuscripts under review.</p>
-          </div>
-          <div class="filter-bar" role="tablist" aria-label="Filter publications">
-            <button class="filter-btn active" data-filter="all">All (10)</button>
-            <button class="filter-btn" data-filter="published">Published (3)</button>
-            <button class="filter-btn" data-filter="preprint">Preprints &amp; Under Review (7)</button>
-            <button class="filter-btn" data-filter="first-author">First Author (5)</button>
-          </div>
-        </div>
-
-        <div class="pub-list" id="pubList"></div>
-      </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">03 · Applied Systems</span>
-          <h2>Selected Research &amp; Engineering Projects</h2>
-          <p>Open-source pipelines, deployed AI prototypes, and environmental &amp; biodiversity assessments.</p>
-        </div>
-
-        <div class="projects-grid">
-          <article class="project-card">
-            <div class="project-top">
-              <span class="mono">Mar 2026 – Present</span>
-              <span class="status-dot">Active</span>
-            </div>
-            <h3>Global Methane Monitoring Pipeline</h3>
-            <p>End-to-end automated data pipeline for satellite-based methane emission trend analysis, anomaly detection, and geospatial visualisation.</p>
-            <div class="tag-row">
-              <span>Python</span><span>NetCDF</span><span>Remote Sensing</span><span>Data Pipeline</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-top">
-              <span class="mono">Oct 2025 – Present</span>
-              <a href="https://hanielcj1234-disaster-classifier-ai.hf.space" target="_blank" rel="noopener" class="project-link">Live Demo ↗</a>
-            </div>
-            <h3>Natural Disaster Prediction Model with Curated Sensor Data</h3>
-            <p>Deep-learning multi-hazard classifier trained on curated environmental sensor streams and deployed as an interactive public web demonstration on Hugging Face Spaces.</p>
-            <div class="tag-row">
-              <span>Deep Learning</span><span>PyTorch</span><span>Hugging Face</span><span>Sensor Data</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-top">
-              <span class="mono">Jan – Mar 2026</span>
-              <span class="badge-mini">UNFCCC AI Semi-Finalist</span>
-            </div>
-            <h3>Early Warning System for Climate-Induced Natural Disasters</h3>
-            <p>Open-source AI multi-hazard early warning and climate resilience platform combining CMIP6 projections with human–environment interaction data, piloted in Ghana and Burkina Faso.</p>
-            <div class="tag-row">
-              <span>CMIP6</span><span>Multi-Hazard EWS</span><span>Explainable AI</span><span>West Africa</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-top">
-              <span class="mono">2023 – 2024</span>
-              <span class="badge-mini">Field &amp; ESIA</span>
-            </div>
-            <h3>Environmental &amp; Biodiversity Impact Assessments</h3>
-            <p>Contributed quantitative baseline analysis, environmental risk screening, and ISO 14001 compliance across major Ethiopian infrastructure projects: Tulu Kapi Gold Mine EIA (2023), Aisha Wind Farm Biodiversity Study (2024), and Calub Hilala LNG EIA (2024).</p>
-            <div class="tag-row">
-              <span>ESIA / EIA</span><span>Biodiversity</span><span>ISO 14001</span><span>GIS</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience & Education -->
-    <section class="section section-alt" id="experience">
-      <div class="container dual-grid">
+    <!-- Career & Education (2-Column Editorial List) -->
+    <section class="wrapper section-block" id="career">
+      <div class="career-grid">
         <div>
-          <div class="section-header compact">
-            <span class="section-kicker">04 · Career</span>
-            <h2>Professional Experience</h2>
-          </div>
-
-          <div class="timeline">
-            <div class="timeline-item">
-              <span class="timeline-date">May 2026 – Present</span>
+          <h2 class="kicker">PROFESSIONAL EXPERIENCE</h2>
+          <div class="clean-timeline">
+            <div class="tl-entry">
+              <span class="mono tl-date">May 2026 – Present</span>
               <h3>Cluster Co-Lead, Innovation, AI &amp; Advanced Risk Intelligence</h3>
-              <p class="timeline-org">International Association of Disaster Management (EWRIC) · Stockholm</p>
-              <p class="timeline-desc">Co-leading international working-group initiatives on AI-enabled early warning, geospatial risk intelligence, and disaster resilience (Appointment Cert. <code>IADM-APT-2026-69610739</code>).</p>
+              <p class="tl-org">International Association of Disaster Management (EWRIC) · Stockholm</p>
+              <p>Co-leading international working-group initiatives on AI early warning and risk intelligence (Cert. <code>IADM-APT-2026-69610739</code>).</p>
             </div>
-
-            <div class="timeline-item">
-              <span class="timeline-date">Mar – Jun 2025</span>
+            <div class="tl-entry">
+              <span class="mono tl-date">Mar – Jun 2025</span>
               <h3>Carbon Finance Researcher (Remote)</h3>
-              <p class="timeline-org">Sustinere Global · Montreal, Canada</p>
-              <p class="timeline-desc">Conducted carbon market analysis, emissions accounting research, and nature-based climate finance assessments.</p>
+              <p class="tl-org">Sustinere Global · Montreal</p>
+              <p>Carbon finance analysis, emissions accounting, and climate mitigation assessment.</p>
             </div>
-
-            <div class="timeline-item">
-              <span class="timeline-date">Feb – Jul 2025</span>
+            <div class="tl-entry">
+              <span class="mono tl-date">Feb – Jul 2025</span>
               <h3>Environmental Health, Safety &amp; Marketing Officer</h3>
-              <p class="timeline-org">InterEthiopia Solutions · Addis Ababa, Ethiopia</p>
-              <p class="timeline-desc">Managed EHS compliance, sustainability reporting, and environmental stakeholder communications.</p>
+              <p class="tl-org">InterEthiopia Solutions · Addis Ababa</p>
+              <p>EHS compliance, environmental risk monitoring, and sustainability reporting.</p>
             </div>
-
-            <div class="timeline-item">
-              <span class="timeline-date">May 2024 – Mar 2025</span>
+            <div class="tl-entry">
+              <span class="mono tl-date">May 2024 – Mar 2025</span>
               <h3>Co-Director of Research</h3>
-              <p class="timeline-org">Akababinet · Addis Ababa, Ethiopia</p>
-              <p class="timeline-desc">Directed applied environmental research initiatives, climate-data synthesis, and youth-led sustainability studies.</p>
+              <p class="tl-org">Akababinet · Addis Ababa</p>
+              <p>Directed applied environmental research and data-driven sustainability initiatives.</p>
             </div>
-
-            <div class="timeline-item">
-              <span class="timeline-date">Jun 2023 – Dec 2024</span>
+            <div class="tl-entry">
+              <span class="mono tl-date">Jun 2023 – Dec 2024</span>
               <h3>Junior Environmental Engineer</h3>
-              <p class="timeline-org">TS Environment Technology · Addis Ababa, Ethiopia</p>
-              <p class="timeline-desc">Executed Environmental and Social Impact Assessments (Tulu Kapi Gold Mine, Calub Hilala LNG), biodiversity studies (Aisha Wind Farm), and ISO 14001 auditing.</p>
+              <p class="tl-org">TS Environment Technology · Addis Ababa</p>
+              <p>Delivered EIA and biodiversity studies (Tulu Kapi Gold Mine, Aisha Wind Farm, Calub Hilala LNG).</p>
             </div>
           </div>
         </div>
 
-        <div id="education">
-          <div class="section-header compact">
-            <span class="section-kicker">05 · Academic Training</span>
-            <h2>Education &amp; Specialized Training</h2>
-          </div>
-
-          <div class="timeline">
-            <div class="timeline-item">
-              <span class="timeline-date">2025 – Present (Expected Aug 2027)</span>
+        <div>
+          <h2 class="kicker">EDUCATION &amp; TRAINING</h2>
+          <div class="clean-timeline">
+            <div class="tl-entry">
+              <span class="mono tl-date">2025 – Present (Exp. Aug 2027)</span>
               <h3>MSc in Climate Change Engineering</h3>
-              <p class="timeline-org">Pan African University Institute of Water and Energy Sciences (PAUWES) · Tlemcen, Algeria</p>
-              <p class="timeline-desc">African Union Scholar. 60 ECTS completed with <strong>Grade A / Excellent</strong> (Sem 1: 86.61/100, Sem 2: 86.90/100). Thesis on physics-guided ConvLSTM heatwave prediction.</p>
+              <p class="tl-org">PAUWES · Pan African University · Tlemcen, Algeria</p>
+              <p>African Union Scholar · 60 ECTS (Sem 1: 86.61/100, Sem 2: 86.90/100, Grade A / Excellent).</p>
             </div>
-
-            <div class="timeline-item">
-              <span class="timeline-date">4 – 24 Jul 2026</span>
+            <div class="tl-entry">
+              <span class="mono tl-date">4 – 24 Jul 2026</span>
               <h3>Senior Advanced Student — Meteorology &amp; Atmospheric Sciences</h3>
-              <p class="timeline-org">Fudan University · WMO / MAP-AQ / IRDR Summer School · Shanghai, China</p>
-              <p class="timeline-desc">Certificate of Completion (<code>CCRR2026073</code>) &amp; Poster Presentation on ML prediction of early-season wildfire risk in Ghana's Guinea Savannah under CMIP6 scenarios.</p>
+              <p class="tl-org">Fudan University · WMO / MAP-AQ / IRDR · Shanghai, China</p>
+              <p>International Summer School on Climate Change &amp; Risk Reduction (Cert. <code>CCRR2026073</code>) &amp; Poster Presentation.</p>
             </div>
-
-            <div class="timeline-item">
-              <span class="timeline-date">2019 – 2024</span>
+            <div class="tl-entry">
+              <span class="mono tl-date">2019 – 2024</span>
               <h3>BSc in Environmental Engineering</h3>
-              <p class="timeline-org">Addis Ababa Science and Technology University (AASTU) · Ethiopia</p>
-              <p class="timeline-desc">Awarded the <strong>President's Award for Academic Excellence</strong> (2023/24, Semester GPA 3.90/4.00). Medium of Instruction: English.</p>
+              <p class="tl-org">Addis Ababa Science and Technology University (AASTU)</p>
+              <p>President's Award for Academic Excellence (2023/24, Semester GPA 3.90/4.00). English medium of instruction.</p>
             </div>
-
-            <div class="timeline-item">
-              <span class="timeline-date">2019 – 2024</span>
+            <div class="tl-entry">
+              <span class="mono tl-date">2019 – 2024</span>
               <h3>BA in Global Studies and International Relations</h3>
-              <p class="timeline-org">New Generation University College · Addis Ababa, Ethiopia</p>
-              <p class="timeline-desc">Interdisciplinary grounding in international climate governance, diplomacy, and African regional development.</p>
+              <p class="tl-org">New Generation University College · Addis Ababa</p>
+              <p>International climate policy, governance, and regional sustainable development.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Awards, Skills & Languages -->
-    <section class="section" id="awards">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">06 · Recognition &amp; Toolkit</span>
-          <h2>Honors, Leadership &amp; Technical Skills</h2>
+    <!-- Honors, Skills, Languages & Referees -->
+    <section class="wrapper section-block" id="awards">
+      <h2 class="kicker">HONORS, SKILLS &amp; REFEREES</h2>
+      <div class="awards-strip">
+        <div class="flat-card compact">
+          <span class="mono accent-pink">2026</span>
+          <h3>UNFCCC AI for Climate Action Award</h3>
+          <p>Semi-Finalist (Team Wallelgn Tema) — Open-source AI multi-hazard platform piloted in Ghana &amp; Burkina Faso.</p>
+        </div>
+        <div class="flat-card compact">
+          <span class="mono accent-pink">2024</span>
+          <h3>AASTU President's Award</h3>
+          <p>Academic Excellence in Environmental Engineering (2023/24, GPA 3.90, <code>SN:AASTUPA0063/2016</code>).</p>
+        </div>
+        <div class="flat-card compact">
+          <span class="mono accent-pink">2025–2027</span>
+          <h3>African Union Scholar</h3>
+          <p>Selected scholar under the African Union capacity-building programme for future leaders of the continent.</p>
+        </div>
+        <div class="flat-card compact">
+          <span class="mono accent-pink">2025–Present</span>
+          <h3>World IEP Ambassador &amp; IADM</h3>
+          <p>Institute for Economics and Peace Ambassador &amp; IADM Active Member (<code>IADM-2026-000180</code>).</p>
+        </div>
+      </div>
+
+      <div class="toolkit-grid">
+        <div class="callout-box neutral">
+          <h3>Technical Stack &amp; Languages</h3>
+          <p class="stack-row"><strong>Climate &amp; ML:</strong> Python, PyTorch/ConvLSTM, LightGBM, XGBoost, CatBoost, TreeSHAP, NetCDF/xarray, CMIP6, APSIM NextGen</p>
+          <p class="stack-row"><strong>Geospatial:</strong> QGIS, GRASS GIS, MODIS/VIIRS/SMAP Remote Sensing, ERA5-Land, CHIRPS, SRTM DEMs, GeoPandas, Cartopy</p>
+          <p class="stack-row"><strong>Environmental:</strong> ESIA/EIA, Risk Assessment, ISO 14001 EMS, Sustainability Reporting</p>
+          <p class="stack-row"><strong>Languages:</strong> Amharic (Mother tongue) · English (C2 Reading, C1 Listening/Writing, B2 Spoken) · French (A2)</p>
         </div>
 
-        <div class="awards-grid">
-          <div class="award-card">
-            <span class="award-year">2026</span>
-            <h3>UNFCCC AI for Climate Action Award — Semi-Finalist</h3>
-            <p>Team Wallelgn Tema — Open-source AI multi-hazard early warning &amp; climate resilience platform piloted in Ghana and Burkina Faso.</p>
-          </div>
-          <div class="award-card">
-            <span class="award-year">2024</span>
-            <h3>President's Award for Academic Excellence</h3>
-            <p>Addis Ababa Science and Technology University (AASTU), Environmental Engineering (2023/24, Semester GPA 3.90, <code>SN:AASTUPA0063/2016</code>).</p>
-          </div>
-          <div class="award-card">
-            <span class="award-year">2025–2027</span>
-            <h3>African Union Capacity Building Scholar</h3>
-            <p>Selected scholar of the African Union Pan African University programme for future leaders of the continent.</p>
-          </div>
-          <div class="award-card">
-            <span class="award-year">2025–Present</span>
-            <h3>World IEP Ambassador &amp; IADM Member</h3>
-            <p>Ambassador at the Institute for Economics and Peace (Apr 2025–Present) and Active Member of IADM (<code>IADM-2026-000180</code>).</p>
-          </div>
-        </div>
-
-        <div class="skills-layout">
-          <div class="skills-panel">
-            <h3>Technical Competencies</h3>
-            <div class="skill-groups">
-              <div class="skill-group">
-                <h4>Climate &amp; Data Science</h4>
-                <div class="tag-row">
-                  <span>Python</span><span>Machine Learning</span><span>Deep Learning (ConvLSTM)</span><span>LightGBM / XGBoost / CatBoost</span><span>TreeSHAP</span><span>NetCDF / xarray</span><span>CMIP6 Projections</span><span>APSIM NextGen</span>
-                </div>
-              </div>
-              <div class="skill-group">
-                <h4>Geospatial &amp; Earth Observation</h4>
-                <div class="tag-row">
-                  <span>QGIS</span><span>GRASS GIS</span><span>Remote Sensing (MODIS / VIIRS / SMAP)</span><span>ERA5-Land &amp; CHIRPS</span><span>SRTM Terrain Analysis</span><span>GeoPandas &amp; Cartopy</span><span>Spatial Cross-Validation</span>
-                </div>
-              </div>
-              <div class="skill-group">
-                <h4>Environmental Management &amp; Tools</h4>
-                <div class="tag-row">
-                  <span>Environmental Impact Assessment (EIA)</span><span>Risk Assessment</span><span>ISO 14001 EMS</span><span>Sustainability Reporting</span><span>Database Management</span><span>Git / Linux</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="languages-panel">
-            <h3>Languages</h3>
-            <div class="lang-item">
-              <div class="lang-top"><span>Amharic</span><span class="mono">Mother Tongue</span></div>
-              <div class="lang-bar"><span style="width:100%"></span></div>
-            </div>
-            <div class="lang-item">
-              <div class="lang-top"><span>English</span><span class="mono">C1/C2 · Proficient</span></div>
-              <div class="lang-bar"><span style="width:94%"></span></div>
-              <small>C2 Reading · C1 Listening &amp; Writing · B2 Spoken · Medium of Instruction</small>
-            </div>
-            <div class="lang-item">
-              <div class="lang-top"><span>French</span><span class="mono">A2 · Elementary</span></div>
-              <div class="lang-bar"><span style="width:35%"></span></div>
-            </div>
-
-            <div class="referees-box">
-              <h3>Academic Referees</h3>
-              <ul>
-                <li><strong>Prof. Desalegn Yayeh Ayal</strong> — Addis Ababa University (<a href="mailto:desalegn.yayeh@aau.edu.et">desalegn.yayeh@aau.edu.et</a>)</li>
-                <li><strong>Dr. Ebenezer Afrifa-Yamoah</strong> — Edith Cowan University (<a href="mailto:e.afrifayamoah@ecu.edu.au">e.afrifayamoah@ecu.edu.au</a>)</li>
-                <li><strong>Dr. Awoke Guadie</strong> — Arba Minch University (<a href="mailto:awokeg@yahoo.com">awokeg@yahoo.com</a>)</li>
-              </ul>
-            </div>
-          </div>
+        <div class="callout-box neutral">
+          <h3>Academic Referees</h3>
+          <ul class="ref-list">
+            <li><strong>Prof. Desalegn Yayeh Ayal</strong> — Assoc. Prof. &amp; Head, Center for Food Security Studies, Addis Ababa University · <a href="mailto:desalegn.yayeh@aau.edu.et">desalegn.yayeh@aau.edu.et</a></li>
+            <li><strong>Dr. Ebenezer Afrifa-Yamoah</strong> — Senior Lecturer in Statistical Data Science, Edith Cowan University · <a href="mailto:e.afrifayamoah@ecu.edu.au">e.afrifayamoah@ecu.edu.au</a></li>
+            <li><strong>Dr. Awoke Guadie</strong> — Head, Research &amp; Postgraduate Office, Arba Minch University · <a href="mailto:awokeg@yahoo.com">awokeg@yahoo.com</a></li>
+          </ul>
         </div>
       </div>
     </section>
 
     <!-- Contact Section (Supabase-Ready + Mailto Fallback) -->
-    <section class="section section-alt" id="contact">
-      <div class="container contact-grid">
-        <div class="contact-info">
-          <span class="section-kicker">07 · Connect</span>
-          <h2>Research Collaborations, PhD &amp; Advisory Inquiries</h2>
+    <section class="wrapper section-block" id="contact">
+      <div class="contact-card">
+        <div class="contact-left">
+          <h2 class="kicker">GET IN TOUCH</h2>
+          <h3>Let's collaborate on climate AI, risk modelling, or PhD research.</h3>
           <p>
-            I welcome collaborations on climate-extremes modelling, geospatial foundation models, early warning systems, and PhD / fellowship opportunities starting from 2027.
+            Based at PAUWES in Tlemcen, Algeria (Ethiopian national). Reach out for research collaborations, datasets/code inquiries, speaking invitations, or 2027 PhD &amp; fellowship opportunities.
           </p>
-
-          <div class="contact-details">
-            <div>
-              <span class="fact-label">Email</span>
-              <a href="mailto:hanielcj1234@gmail.com">hanielcj1234@gmail.com</a>
-            </div>
-            <div>
-              <span class="fact-label">Phone / WhatsApp</span>
-              <a href="tel:+213563554849">+213 563 554 849</a>
-            </div>
-            <div>
-              <span class="fact-label">Location</span>
-              <span>PAUWES, Tlemcen, Algeria</span>
-            </div>
-            <div>
-              <span class="fact-label">ORCID</span>
-              <a href="https://orcid.org/0009-0006-2127-7609" target="_blank" rel="noopener">0009-0006-2127-7609</a>
-            </div>
+          <div class="direct-links">
+            <a href="mailto:hanielcj1234@gmail.com">hanielcj1234@gmail.com</a>
+            <span>·</span>
+            <a href="tel:+213563554849">+213 563 554 849</a>
           </div>
         </div>
 
         <form class="contact-form" id="contactForm">
-          <h3>Send a Direct Message</h3>
-          <div class="form-row">
-            <label for="senderName">Full Name</label>
-            <input type="text" id="senderName" name="name" required placeholder="Dr. Jane Doe" />
+          <div class="field-pair">
+            <div class="field">
+              <label for="senderName">Name</label>
+              <input type="text" id="senderName" required placeholder="Your name" />
+            </div>
+            <div class="field">
+              <label for="senderEmail">Email</label>
+              <input type="email" id="senderEmail" required placeholder="you@institution.org" />
+            </div>
           </div>
-          <div class="form-row">
-            <label for="senderEmail">Email Address</label>
-            <input type="email" id="senderEmail" name="email" required placeholder="name@institution.org" />
-          </div>
-          <div class="form-row">
+          <div class="field">
             <label for="senderTopic">Topic</label>
-            <select id="senderTopic" name="topic">
+            <select id="senderTopic">
               <option value="Research Collaboration">Research Collaboration</option>
               <option value="PhD / Fellowship Opportunity">PhD / Fellowship Opportunity</option>
-              <option value="Data / Code Request">Data / Code / Paper Request</option>
-              <option value="Speaking / Advisory">Speaking / Advisory</option>
+              <option value="Paper / Code Inquiry">Paper / Code Inquiry</option>
+              <option value="Advisory / Speaking">Advisory / Speaking</option>
             </select>
           </div>
-          <div class="form-row">
+          <div class="field">
             <label for="senderMessage">Message</label>
-            <textarea id="senderMessage" name="message" rows="4" required placeholder="Share details about your research group, project, or inquiry..."></textarea>
+            <textarea id="senderMessage" rows="3" required placeholder="Write your message..."></textarea>
           </div>
-          <button type="submit" class="btn btn-primary full-width" id="submitBtn">Send Message</button>
+          <button type="submit" class="cta-primary full" id="submitBtn">Send Message →</button>
           <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
   </main>
 
+  <!-- Soft Tinted Footer -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>&copy; <span id="year"></span> Wallelgn Melese Tema. Open-source portfolio built with HTML, CSS &amp; JS.</p>
-      <div class="footer-links">
+    <div class="wrapper footer-grid">
+      <div>
+        <a href="#top" class="wordmark footer-brand">Wallelgn Tema</a>
+        <p class="footer-note">Thanks for reading! Built as a fast, zero-dependency open-source site hosted free on GitHub Pages.</p>
+        <p class="footer-copy">&copy; <span id="year"></span> Wallelgn Melese Tema. All rights reserved.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Research</h4>
+        <a href="#articles">Publications</a>
+        <a href="#thesis">MSc Thesis</a>
+        <a href="#projects">Projects</a>
+        <a href="assets/docs/Wallelgn_Melese_Tema_CV.pdf" target="_blank" rel="noopener">Academic CV</a>
+      </div>
+      <div class="footer-col">
+        <h4>Links</h4>
         <a href="https://orcid.org/0009-0006-2127-7609" target="_blank" rel="noopener">ORCID</a>
         <a href="https://www.linkedin.com/in/wallelgnmelese/" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://github.com/bezaleel90" target="_blank" rel="noopener">GitHub</a>
-        <a href="#top">Back to top ↑</a>
+        <a href="https://hanielcj1234-disaster-classifier-ai.hf.space" target="_blank" rel="noopener">Hugging Face Demo</a>
       </div>
     </div>
   </footer>
 
-  <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
   <script src="app.js"></script>
 </body>
 </html>
