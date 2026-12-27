@@ -68,17 +68,30 @@ const PUBLICATIONS = [
     bibtex: `@article{musah2026cooking,\n  author = {Musah, M. and Kiley, F. and Plazas-Ni{\\~n}o, F. and Savanur, S. G. and Tema, Wallelgn Melese},\n  title = {Disaggregating cooking transitions: urban and rural energy demand and emissions pathways in Ghana},\n  publisher = {Cambridge University Press},\n  year = {2026}\n}`
   },
   {
-    status: "preprint",
+    status: "published",
     firstAuthor: true,
     year: 2026,
-    categories: ["preprint", "first-author", "cmip6", "climate-ai"],
-    title: "Directional assessment of future extreme rainfall and drought hazards in Wadi Mekerra Basin (Western Algeria) using an empirical model and bias-corrected CMIP6 projections",
+    categories: ["published", "first-author", "cmip6", "climate-ai"],
+    title: "Directional Assessment of Future Extreme Rainfall and Drought Hazards in Wadi Mekerra Basin (Western Algeria) Using an Empirical Model and Bias-Corrected CMIP6 Projections",
     authors: "Tema, W. M., Mahdi, A., Osman, M., and Balla, A.",
-    venue: "Hydrology and Water Resources · Under Review (HWR-26090314)",
-    summary: "Evaluates directional shifts in hydro-climatic extremes and drought risk across Western Algeria using bias-corrected CMIP6 projections.",
+    venue: "Hydrology and Water Resources (Scilight Press) · Accepted 25 Dec 2026 (HWR-26090314)",
+    summary: "Evaluates directional shifts in extreme rainfall and drought hazards across Western Algeria's Wadi Mekerra Basin using an empirical model and bias-corrected CMIP6 projections.",
     doi: "",
     url: "",
-    bibtex: `@unpublished{tema2026wadimekerra,\n  author = {Tema, Wallelgn Melese and Mahdi, A. and Osman, M. and Balla, A.},\n  title = {Directional assessment of future extreme rainfall and drought hazards in Wadi Mekerra Basin (Western Algeria) using an empirical model and bias-corrected CMIP6 projections},\n  note = {Under review, Hydrology and Water Resources (HWR-26090314)},\n  year = {2026}\n}`
+    bibtex: `@article{tema2026wadimekerra,\n  author = {Tema, Wallelgn Melese and Mahdi, A. and Osman, M. and Balla, A.},\n  title = {Directional Assessment of Future Extreme Rainfall and Drought Hazards in Wadi Mekerra Basin (Western Algeria) Using an Empirical Model and Bias-Corrected CMIP6 Projections},\n  journal = {Hydrology and Water Resources},\n  publisher = {Scilight Press},\n  note = {Accepted 25 Dec 2026, MS HWR-26090314},\n  year = {2026}\n}`
+  },
+  {
+    status: "preprint",
+    firstAuthor: false,
+    year: 2026,
+    categories: ["preprint", "cmip6", "spatial-ml"],
+    title: "Diagnosing SWAT+ reservoir sedimentation and CMIP6 climate sensitivity under gridded calibration in Ethiopia's Omo–Gibe hydropower cascade",
+    authors: "Co-author (with Tema, W. M.)",
+    venue: "Hydrology and Water Resources (Scilight Press) · Submitted 26 Dec 2026 (HWR-26120267)",
+    summary: "Diagnoses SWAT+ reservoir sedimentation dynamics and CMIP6 climate sensitivity under gridded calibration across Ethiopia's Omo–Gibe hydropower cascade.",
+    doi: "",
+    url: "",
+    bibtex: `@unpublished{tema2026swatplus,\n  author = {Tema, Wallelgn Melese and co-authors},\n  title = {Diagnosing SWAT+ reservoir sedimentation and CMIP6 climate sensitivity under gridded calibration in Ethiopia's Omo-Gibe hydropower cascade},\n  note = {Submitted 26 Dec 2026, Hydrology and Water Resources (HWR-26120267)},\n  year = {2026}\n}`
   },
   {
     status: "preprint",
